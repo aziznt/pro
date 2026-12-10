@@ -9,3 +9,9 @@ for food in data:
     price = food.get("price")
     if category == "pizza":
         print(f"{name} {price}")
+
+food_x = max(data, key=lambda x: x['price']) 
+food_y = min(data, key=lambda x: x['price']) 
+
+print(food_x)
+print(food_y)
