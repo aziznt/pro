@@ -15,3 +15,5 @@ food_y = min(data, key=lambda x: x['price'])
 
 print(food_x)
 print(food_y)
+
+print("Salom git")
